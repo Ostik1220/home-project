@@ -1,0 +1,20 @@
+{
+  "name": "home-project",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --no-cache --public-url /handlebars-project",
+    "deploy": "gh-pages -d dist",
+    "predeploy": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.1",
+    "parcel-reporter-clean-dist": "^1.0.4"
+  }
+}

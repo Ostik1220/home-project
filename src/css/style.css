@@ -1,0 +1,11 @@
+.background{
+    background-color: #000000;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: #00ff4c;
+    margin: 100px auto;
+    transition: all 0.5s ease;
+}
